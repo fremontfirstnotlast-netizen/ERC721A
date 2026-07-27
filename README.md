@@ -1,4 +1,4 @@
-[![Docs][docs-shield]][docs-url]
+<[![Docs][docs-shield]][docs-url]
 [![NPM][npm-shield]][npm-url]
 [![CI][ci-shield]][ci-url]
 [![Issues][issues-shield]][issues-url]
